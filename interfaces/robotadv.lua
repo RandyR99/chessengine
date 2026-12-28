@@ -13,7 +13,10 @@ interface.edit = false
 local throttled = true
 
 -- the level is kept at 0xceb0, the move list at 0xd46e (battery RAM)
-local mem = machine.devices[":maincpu"].spaces["program"]
+-- looked up on each use: on Android this file can load before the machine is running
+local function program_memory()
+	return machine.devices[":maincpu"].spaces["program"]
+end
 local adr = 0xd46e
 local led = 2
 
@@ -22,6 +25,7 @@ function interface.setlevel()
 		return
 	end
 	interface.cur_level = interface.level
+	local mem = program_memory()
 	mem:write_u8(0xceb0, interface.level)
 	mem:write_u8(0xceb1, interface.level)
 --	send_input(":IN.0", 0x40, 1) -- Level
@@ -40,6 +44,7 @@ function interface.setup_machine()
 	adr = 0xd46e
 	led = 2
 
+	local mem = program_memory()
 	interface.cur_level = mem:read_u8(0xceb0)
 	interface.setlevel()
 end
@@ -174,6 +179,7 @@ end
 function interface.is_selected(x, y)
 --	if output_value("1." .. led) ~= 0 then -- slower but safer
 	if get_piece_sb(x, y) ~= get_piece_id(x, y) then
+		local mem = program_memory()
 		local z1 = mem:read_u8(adr) & 0x77
 		local z2 = mem:read_u8(adr + 1) & 0x77
 		local x1 = 8-(z1>>4)
