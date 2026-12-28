@@ -1123,6 +1123,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [65927ac](https://github.com/RandyR99/chessengine/commit/65927ac) 2026-11-19 chessengine: docs: rebuild for the 2026-11-19 reset fixes (diamond2, sdiamond, fphantom, arb_sargon25, stratos)
 - [8351cb4](https://github.com/RandyR99/chessengine/commit/8351cb4) 2026-11-19 chessengine: stratos: no MAME soft reset on ucinewgame, press New Game after the LED sweep
 - [9473ebb](https://github.com/RandyR99/chessengine/commit/9473ebb) 2026-10-31 chessengine: tking (tkinga, tkingb): Level option applied, info display selected in start_play, ver. D info display found by stepping
 - [542b983](https://github.com/RandyR99/chessengine/commit/542b983) 2026-10-30 chessengine: show_info: Novag, stratos and ccmk5 send only values read in the current search. sexperta/sfortea, nsnova/supremo and cfortea already read the score with the…

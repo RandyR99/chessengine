@@ -271,6 +271,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [9e17d04](https://github.com/RandyR99/chessengine/commit/9e17d04) 2026-12-28 chessengine: sjunior: show the moves on the board
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
 - [d2c9012](https://github.com/RandyR99/chessengine/commit/d2c9012) 2026-10-13 chessengine: sjunior: port to MAME 0.289 (output proxies, RAM via data space)

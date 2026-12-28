@@ -121,6 +121,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [9b508fb](https://github.com/RandyR99/chessengine/commit/9b508fb) 2026-10-20 chessengine: cc1, cc3, cc10c: port to MAME 0.289 (output proxies); cc3 history replay via DM entries; cc10c set_pos via Problem Mode + edit_game
 - [1f32161](https://github.com/RandyR99/mame_for_picochess/commit/1f32161) 2026-10-20 mame_for_picochess: cc1, cc3, cc10c: levels per conventions; new cc10c retro.ini entry (elo 1125)
@@ -142,6 +143,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [9b508fb](https://github.com/RandyR99/chessengine/commit/9b508fb) 2026-10-20 chessengine: cc1, cc3, cc10c: port to MAME 0.289 (output proxies); cc3 history replay via DM entries; cc10c set_pos via Problem Mode + edit_game
 - [1f32161](https://github.com/RandyR99/mame_for_picochess/commit/1f32161) 2026-10-20 mame_for_picochess: cc1, cc3, cc10c: levels per conventions; new cc10c retro.ini entry (elo 1125)
@@ -234,6 +236,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [9b508fb](https://github.com/RandyR99/chessengine/commit/9b508fb) 2026-10-20 chessengine: cc1, cc3, cc10c: port to MAME 0.289 (output proxies); cc3 history replay via DM entries; cc10c set_pos via Problem Mode + edit_game
@@ -323,6 +326,8 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [f3725cf](https://github.com/RandyR99/chessengine/commit/f3725cf) 2026-12-28 chessengine: phantom: show the machine's promotion without a spare piece (fphantom, cphantom)
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [4601fb7](https://github.com/RandyR99/chessengine/commit/4601fb7) 2026-11-09 chessengine: cphantom: play the power-on greeting
 - [b61bde2](https://github.com/RandyR99/chessengine/commit/b61bde2) 2026-11-05 chessengine: fphantom, cphantom: wait for the power-on arm test to end
 - [021277d](https://github.com/RandyR99/chessengine/commit/021277d) 2026-11-01 chessengine: ucinewgame: skip the soft reset via interface.no_soft_reset instead of a name list
@@ -345,6 +350,9 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [f3725cf](https://github.com/RandyR99/chessengine/commit/f3725cf) 2026-12-28 chessengine: phantom: show the machine's promotion without a spare piece (fphantom, cphantom)
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
+- [65927ac](https://github.com/RandyR99/chessengine/commit/65927ac) 2026-11-19 chessengine: docs: rebuild for the 2026-11-19 reset fixes (diamond2, sdiamond, fphantom, arb_sargon25, stratos)
 - [893b2e0](https://github.com/RandyR99/chessengine/commit/893b2e0) 2026-11-19 chessengine: fphantom: press CLEAR on the lone 'n' so the arm makes the mating move
 - [27e33f6](https://github.com/RandyR99/chessengine/commit/27e33f6) 2026-11-19 chessengine: fphantom: confirm NEW with LEVEL + CLEAR after a reset, set the level after the arm is done
 - [b61bde2](https://github.com/RandyR99/chessengine/commit/b61bde2) 2026-11-05 chessengine: fphantom, cphantom: wait for the power-on arm test to end
@@ -371,6 +379,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [ec36152](https://github.com/RandyR99/chessengine/commit/ec36152) 2026-12-28 chessengine: csc: replayed captures on the board
 - [64d3c59](https://github.com/RandyR99/chessengine/commit/64d3c59) 2026-11-09 chessengine: csc: wait for the whole greeting before CL
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [143c876](https://github.com/RandyR99/chessengine/commit/143c876) 2026-10-20 chessengine: csc, super9cc: port to MAME 0.289 from the original files (output proxies, ioport API)
@@ -561,6 +570,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [b701d8a](https://github.com/RandyR99/chessengine/commit/b701d8a) 2026-12-28 chessengine: sc6: replayed captures on the board (fscc6, classic, gambitv, miniscc)
 - [50ddb2d](https://github.com/RandyR99/mame_for_picochess/commit/50ddb2d) 2026-11-10 mame_for_picochess: check_softlist_roms.sh: list the missing ROM files and find them by CRC
 - [fb8e235](https://github.com/RandyR99/chessengine/commit/fb8e235) 2026-11-09 chessengine: gambitv: play the power-on greeting, no RE after it
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
@@ -582,6 +592,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [b701d8a](https://github.com/RandyR99/chessengine/commit/b701d8a) 2026-12-28 chessengine: sc6: replayed captures on the board (fscc6, classic, gambitv, miniscc)
 - [fb8e235](https://github.com/RandyR99/chessengine/commit/fb8e235) 2026-11-09 chessengine: gambitv: play the power-on greeting, no RE after it
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -644,6 +655,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [b4fe2f1](https://github.com/RandyR99/chessengine/commit/b4fe2f1) 2026-12-28 chessengine: feldo: replayed captures on the board
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [90c6d0c](https://github.com/RandyR99/chessengine/commit/90c6d0c) 2026-10-21 chessengine: feldo: port to MAME 0.289 from the MessChess file; new edit_game (final position); no REVERSE after an instant forced reply
@@ -1019,6 +1031,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [934eb83](https://github.com/RandyR99/chessengine/commit/934eb83) 2026-11-11 chessengine: Speed option: set the real speed, not a multiple of -speed
 - [d7210b3](https://github.com/RandyR99/chessengine/commit/d7210b3) 2026-11-09 chessengine: fexcelv: play the power-on greeting before the sound goes off
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1196,6 +1209,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [5c3ad28](https://github.com/RandyR99/chessengine/commit/5c3ad28) 2026-12-28 chessengine: miniscco: replayed captures on the board
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [9d2c7f1](https://github.com/RandyR99/chessengine/commit/9d2c7f1) 2026-10-21 chessengine: miniscco: output proxies via output_value; new edit_game (final position)
@@ -1218,6 +1232,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [b701d8a](https://github.com/RandyR99/chessengine/commit/b701d8a) 2026-12-28 chessengine: sc6: replayed captures on the board (fscc6, classic, gambitv, miniscc)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [046d8db](https://github.com/RandyR99/mame_for_picochess/commit/046d8db) 2026-10-23 mame_for_picochess: fscc8: 7 levels from the manual (Level N headings, 24 h and Analysis dropped); new retro entry; miniscc web name within 40 characters
@@ -1849,6 +1864,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [b701d8a](https://github.com/RandyR99/chessengine/commit/b701d8a) 2026-12-28 chessengine: sc6: replayed captures on the board (fscc6, classic, gambitv, miniscc)
 - [fb8e235](https://github.com/RandyR99/chessengine/commit/fb8e235) 2026-11-09 chessengine: gambitv: play the power-on greeting, no RE after it
 - [a20596e](https://github.com/RandyR99/chessengine/commit/a20596e) 2026-10-22 chessengine: fscc6, miniscc, classic, gambitv: output proxies via output_value; new edit_game (final position); classic shared by gambitv as in MessChess, full RAM board…
 - [79a093d](https://github.com/RandyR99/mame_for_picochess/commit/79a093d) 2026-10-22 mame_for_picochess: Phantoms, Sensory 12, SC6 family: levels per manuals, Level N headings; fphantom re-enabled (mate lockup gone); new retro.ini entries fscc12a, fscc6, miniscc…
@@ -1870,6 +1886,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [2a2c5ab](https://github.com/RandyR99/chessengine/commit/2a2c5ab) 2026-12-28 chessengine: fscc8: replayed captures on the board
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [7082407](https://github.com/RandyR99/chessengine/commit/7082407) 2026-10-23 chessengine: fscc8: output proxies via output_value; new edit_game (silent replay, RE, final position); get_module/get_author
@@ -1984,6 +2001,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [b701d8a](https://github.com/RandyR99/chessengine/commit/b701d8a) 2026-12-28 chessengine: sc6: replayed captures on the board (fscc6, classic, gambitv, miniscc)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [a20596e](https://github.com/RandyR99/chessengine/commit/a20596e) 2026-10-22 chessengine: fscc6, miniscc, classic, gambitv: output proxies via output_value; new edit_game (final position); classic shared by gambitv as in MessChess, full RAM board…
@@ -2154,6 +2172,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [5ce5558](https://github.com/RandyR99/chessengine/commit/5ce5558) 2026-12-28 chessengine: vsc: replayed captures on the board
 - [ccbc73d](https://github.com/RandyR99/chessengine/commit/ccbc73d) 2026-11-09 chessengine: vsc: wait for the whole greeting before CL
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…

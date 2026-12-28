@@ -79,6 +79,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [75dbbf5](https://github.com/RandyR99/chessengine/commit/75dbbf5) 2026-12-28 chessengine: accord: show replayed moves on the board
 - [e0f9db4](https://github.com/RandyR99/chessengine/commit/e0f9db4) 2026-11-04 chessengine: docs: live info on Boris, accord limit
 - [255c534](https://github.com/RandyR99/chessengine/commit/255c534) 2026-11-04 chessengine: accord, constjr: back to their own underpromotion in Set Up mode
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
@@ -122,6 +123,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
 - [56cb5bc](https://github.com/RandyR99/chessengine/commit/56cb5bc) 2026-10-16 chessengine: ccdelta1: port to MAME 0.289, re-enable set_pos, add edit_game
@@ -146,6 +148,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [2281abb](https://github.com/RandyR99/mame_for_picochess/commit/2281abb) 2026-10-17 mame_for_picochess: levels: 5 s minimum per move in all non-Fidelity/H+G .uci files; risc2500 family
 - [625d02a](https://github.com/RandyR99/chessengine/commit/625d02a) 2026-10-13 chessengine: Convert CRLF line endings to LF
 - [315874f](https://github.com/RandyR99/chessengine/commit/315874f) 2026-10-10 chessengine: compuchess: port to MAME 0.289, bring over CB-Emu MessChess fixes
@@ -223,6 +226,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [9aee91d](https://github.com/RandyR99/chessengine/commit/9aee91d) 2026-11-04 chessengine: init.lua: player's underpromotion through the position setup
 - [e98fc39](https://github.com/RandyR99/mame_for_picochess/commit/e98fc39) 2026-10-29 mame_for_picochess: retro.ini: ponder/brain = y for 32 sets measured to think on the player's time (Phase 3 ponder check, RAM activity during the player's turn from a non-book p…
@@ -245,6 +249,8 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
+- [066519c](https://github.com/RandyR99/mame_for_picochess/commit/066519c) 2026-11-27 mame_for_picochess: robotadv: forearm cam for the layout script, mechanical sound volume setting
 - [828964d](https://github.com/RandyR99/mame_for_picochess/commit/828964d) 2026-11-16 mame_for_picochess: robotadv: mechanical sounds in the headless engine too
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
 - [c189a33](https://github.com/RandyR99/mame_for_picochess/commit/c189a33) 2026-10-27 mame_for_picochess: Revisit phase 2 step 1: 35 .uci files to conventions (Level n headings from PicoTimeControl, easiest to hardest within per-move/game/tournament groups, tourn…
@@ -403,6 +409,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [896c71b](https://github.com/RandyR99/chessengine/commit/896c71b) 2026-12-28 chessengine: constjr: show replayed moves on the board
 - [255c534](https://github.com/RandyR99/chessengine/commit/255c534) 2026-11-04 chessengine: accord, constjr: back to their own underpromotion in Set Up mode
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
@@ -538,6 +545,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [a8a2dbc](https://github.com/RandyR99/chessengine/commit/a8a2dbc) 2026-12-28 chessengine: emerclp, obsidian: move the machine's own piece on the board
 - [e672375](https://github.com/RandyR99/chessengine/commit/e672375) 2026-11-07 chessengine: show_info for the Leonardo family, zircon2, the VIPs, emerclp/obsidian
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
 - [e2aa330](https://github.com/RandyR99/mame_for_picochess/commit/e2aa330) 2026-10-20 mame_for_picochess: uci: tournament headings as '40 moves/2h' instead of '40 moves in 2h'
@@ -813,6 +821,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [65927ac](https://github.com/RandyR99/chessengine/commit/65927ac) 2026-11-19 chessengine: docs: rebuild for the 2026-11-19 reset fixes (diamond2, sdiamond, fphantom, arb_sargon25, stratos)
 - [d2ed8e9](https://github.com/RandyR99/chessengine/commit/d2ed8e9) 2026-11-19 chessengine: sdiamond: wait for the power-on signal after a reset and press New Game
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [e98fc39](https://github.com/RandyR99/mame_for_picochess/commit/e98fc39) 2026-10-29 mame_for_picochess: retro.ini: ponder/brain = y for 32 sets measured to think on the player's time (Phase 3 ponder check, RAM activity during the player's turn from a non-book p…
@@ -838,6 +847,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [65927ac](https://github.com/RandyR99/chessengine/commit/65927ac) 2026-11-19 chessengine: docs: rebuild for the 2026-11-19 reset fixes (diamond2, sdiamond, fphantom, arb_sargon25, stratos)
 - [d2ed8e9](https://github.com/RandyR99/chessengine/commit/d2ed8e9) 2026-11-19 chessengine: sdiamond: wait for the power-on signal after a reset and press New Game
 - [037d3fe](https://github.com/RandyR99/chessengine/commit/037d3fe) 2026-11-19 chessengine: diamond2: wait for the power-on signal after a reset and press New Game
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
@@ -1101,6 +1111,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
 - [e2aa330](https://github.com/RandyR99/mame_for_picochess/commit/e2aa330) 2026-10-20 mame_for_picochess: uci: tournament headings as '40 moves/2h' instead of '40 moves in 2h'

@@ -141,6 +141,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [44e89ec](https://github.com/RandyR99/chessengine/commit/44e89ec) 2026-10-30 chessengine: show_info: tascr30, mephisto. tascr30 (TASC R30): the old code read fixed LCD positions that are empty on this display and sent only empty fields. The LCD sh…
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -164,6 +165,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [44e89ec](https://github.com/RandyR99/chessengine/commit/44e89ec) 2026-10-30 chessengine: show_info: tascr30, mephisto. tascr30 (TASC R30): the old code read fixed LCD positions that are empty on this display and sent only empty fields. The LCD sh…
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -188,6 +190,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [92e759f](https://github.com/RandyR99/chessengine/commit/92e759f) 2026-10-23 chessengine: brikett family: rebuilt from the PicoChessv4 originals with output_value; mephisto3 info line no longer breaks on unknown digits, 1 s per board event during…
@@ -211,6 +214,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [58716f1](https://github.com/RandyR99/mame_for_picochess/commit/58716f1) 2026-10-24 mame_for_picochess: mm1/mm1a/mmirage: .uci from the manuals (mm1 7 levels, mmirage = mephisto2 scheme), new mm1a scripts and retro entry; retro levels/ponder for mm1 (n) and mmi…
@@ -235,6 +239,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [d6815c6](https://github.com/RandyR99/mame_for_picochess/commit/d6815c6) 2026-10-27 mame_for_picochess: Revisit phase 2 step 2: 50 missing working sets added (scripts, _art, .uci from the parent, retro entries; all smoke-tested): borisa, conca, concglapa, sdtor…
@@ -259,6 +264,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [d6815c6](https://github.com/RandyR99/mame_for_picochess/commit/d6815c6) 2026-10-27 mame_for_picochess: Revisit phase 2 step 2: 50 missing working sets added (scripts, _art, .uci from the parent, retro entries; all smoke-tested): borisa, conca, concglapa, sdtor…
@@ -282,6 +288,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [d6815c6](https://github.com/RandyR99/mame_for_picochess/commit/d6815c6) 2026-10-27 mame_for_picochess: Revisit phase 2 step 2: 50 missing working sets added (scripts, _art, .uci from the parent, retro entries; all smoke-tested): borisa, conca, concglapa, sdtor…
@@ -305,6 +312,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [d6815c6](https://github.com/RandyR99/mame_for_picochess/commit/d6815c6) 2026-10-27 mame_for_picochess: Revisit phase 2 step 2: 50 missing working sets added (scripts, _art, .uci from the parent, retro entries; all smoke-tested): borisa, conca, concglapa, sdtor…
@@ -680,6 +688,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [7c4f38d](https://github.com/RandyR99/chessengine/commit/7c4f38d) 2026-10-31 chessengine: show_info: lyon32 (van32, lond32), gen32, berl32t8p (port32t, lyon32t/t8, van32t/t8, lond32t/t8) read the search information from the LCD, without key presse…
 - [506d638](https://github.com/RandyR99/chessengine/commit/506d638) 2026-10-30 chessengine: show_info: no key presses during the machine's search. 16 interfaces read their info by pressing keys (INFO, page keys, CL) while the machine thinks; a press…
 - [8daa1f4](https://github.com/RandyR99/chessengine/commit/8daa1f4) 2026-10-26 chessengine: berl32t8p (modular_tm.cpp, all TM/68030 sets build on it): rebuilt from the PicoChessv4 original with output_value (Gemini's show_info pressed CL/RIGHT/ENT w…
@@ -698,6 +707,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [6a076b4](https://github.com/RandyR99/chessengine/commit/6a076b4) 2026-10-31 chessengine: show_info audit of show_pv_after_move_emu/_player (called every 500 ticks by init.lua; tested with and without each). ccmk5 (Analysis), risc2500 (Down) and s…
 - [506d638](https://github.com/RandyR99/chessengine/commit/506d638) 2026-10-30 chessengine: show_info: no key presses during the machine's search. 16 interfaces read their info by pressing keys (INFO, page keys, CL) while the machine thinks; a press…
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -717,6 +727,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [6a076b4](https://github.com/RandyR99/chessengine/commit/6a076b4) 2026-10-31 chessengine: show_info audit of show_pv_after_move_emu/_player (called every 500 ticks by init.lua; tested with and without each). ccmk5 (Analysis), risc2500 (Down) and s…
 - [506d638](https://github.com/RandyR99/chessengine/commit/506d638) 2026-10-30 chessengine: show_info: no key presses during the machine's search. 16 interfaces read their info by pressing keys (INFO, page keys, CL) while the machine thinks; a press…
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -991,6 +1002,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [7c4f38d](https://github.com/RandyR99/chessengine/commit/7c4f38d) 2026-10-31 chessengine: show_info: lyon32 (van32, lond32), gen32, berl32t8p (port32t, lyon32t/t8, van32t/t8, lond32t/t8) read the search information from the LCD, without key presse…
 - [506d638](https://github.com/RandyR99/chessengine/commit/506d638) 2026-10-30 chessengine: show_info: no key presses during the machine's search. 16 interfaces read their info by pressing keys (INFO, page keys, CL) while the machine thinks; a press…
 - [c3997da](https://github.com/RandyR99/chessengine/commit/c3997da) 2026-10-26 chessengine: modular.cpp family: alm32, alm16, port32, port16, lyon32, lyon16, van16, gen32, lond16 rebuilt from the PicoChessv4 originals with output_value (Gemini's sho…
@@ -1009,6 +1021,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [7c4f38d](https://github.com/RandyR99/chessengine/commit/7c4f38d) 2026-10-31 chessengine: show_info: lyon32 (van32, lond32), gen32, berl32t8p (port32t, lyon32t/t8, van32t/t8, lond32t/t8) read the search information from the LCD, without key presse…
 - [506d638](https://github.com/RandyR99/chessengine/commit/506d638) 2026-10-30 chessengine: show_info: no key presses during the machine's search. 16 interfaces read their info by pressing keys (INFO, page keys, CL) while the machine thinks; a press…
 - [c3997da](https://github.com/RandyR99/chessengine/commit/c3997da) 2026-10-26 chessengine: modular.cpp family: alm32, alm16, port32, port16, lyon32, lyon16, van16, gen32, lond16 rebuilt from the PicoChessv4 originals with output_value (Gemini's sho…
@@ -1027,6 +1040,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [7c4f38d](https://github.com/RandyR99/chessengine/commit/7c4f38d) 2026-10-31 chessengine: show_info: lyon32 (van32, lond32), gen32, berl32t8p (port32t, lyon32t/t8, van32t/t8, lond32t/t8) read the search information from the LCD, without key presse…
 - [506d638](https://github.com/RandyR99/chessengine/commit/506d638) 2026-10-30 chessengine: show_info: no key presses during the machine's search. 16 interfaces read their info by pressing keys (INFO, page keys, CL) while the machine thinks; a press…
 - [c3997da](https://github.com/RandyR99/chessengine/commit/c3997da) 2026-10-26 chessengine: modular.cpp family: alm32, alm16, port32, port16, lyon32, lyon16, van16, gen32, lond16 rebuilt from the PicoChessv4 originals with output_value (Gemini's sho…
@@ -1317,6 +1331,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [0a0e2fc](https://github.com/RandyR99/chessengine/commit/0a0e2fc) 2026-10-24 chessengine: mm1, mmirage: rebuilt from the PicoChessv4 originals with output_value (Gemini's mm1 pressed the nonexistent :KEY.0 and lost digit 4); mm1 promote() waits fo…
 - [58716f1](https://github.com/RandyR99/mame_for_picochess/commit/58716f1) 2026-10-24 mame_for_picochess: mm1/mm1a/mmirage: .uci from the manuals (mm1 7 levels, mmirage = mephisto2 scheme), new mm1a scripts and retro entry; retro levels/ponder for mm1 (n) and mmi…
@@ -1337,6 +1352,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [0a0e2fc](https://github.com/RandyR99/chessengine/commit/0a0e2fc) 2026-10-24 chessengine: mm1, mmirage: rebuilt from the PicoChessv4 originals with output_value (Gemini's mm1 pressed the nonexistent :KEY.0 and lost digit 4); mm1 promote() waits fo…
 - [58716f1](https://github.com/RandyR99/mame_for_picochess/commit/58716f1) 2026-10-24 mame_for_picochess: mm1/mm1a/mmirage: .uci from the manuals (mm1 7 levels, mmirage = mephisto2 scheme), new mm1a scripts and retro entry; retro levels/ponder for mm1 (n) and mmi…
@@ -1594,6 +1610,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [e0c57ef](https://github.com/RandyR99/mame_for_picochess/commit/e0c57ef) 2026-11-11 mame_for_picochess: mm4, mm5: run without the opening book modules; new mm4_exp, mm5_exp
 - [558e529](https://github.com/RandyR99/chessengine/commit/558e529) 2026-10-31 chessengine: show_info: polgar (milano, academy) and y532xl read the search information from RAM, without key presses. polgar keeps the same main line list as mega4 at 0x…
 - [42ec85f](https://github.com/RandyR99/chessengine/commit/42ec85f) 2026-10-31 chessengine: show_info: rebel5 (rebel5a, rebel5b) reads the evaluation and the first move of the main line from RAM like mm4. The Rebell 5.0 program keeps them in the sam…
@@ -1623,6 +1640,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [b0eee03](https://github.com/RandyR99/chessengine/commit/b0eee03) 2026-11-11 chessengine: docs: rebuild for mm4_exp, mm5_exp and the module comments in retro.ini
 - [14126ba](https://github.com/RandyR99/mame_for_picochess/commit/14126ba) 2026-11-11 mame_for_picochess: dgt: mm4_exp, mm5_exp
 - [e0c57ef](https://github.com/RandyR99/mame_for_picochess/commit/e0c57ef) 2026-11-11 mame_for_picochess: mm4, mm5: run without the opening book modules; new mm4_exp, mm5_exp
@@ -1658,6 +1676,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [558e529](https://github.com/RandyR99/chessengine/commit/558e529) 2026-10-31 chessengine: show_info: polgar (milano, academy) and y532xl read the search information from RAM, without key presses. polgar keeps the same main line list as mega4 at 0x…
 - [42ec85f](https://github.com/RandyR99/chessengine/commit/42ec85f) 2026-10-31 chessengine: show_info: rebel5 (rebel5a, rebel5b) reads the evaluation and the first move of the main line from RAM like mm4. The Rebell 5.0 program keeps them in the sam…
 - [617edcb](https://github.com/RandyR99/chessengine/commit/617edcb) 2026-10-31 chessengine: show_info: mm4 (mm4a, mm4b, mm4tk, mm4rebel, mm5, mm5a) reads the evaluation and the first move of the main line from RAM, without key presses (the old INFO…
@@ -1688,6 +1707,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [558e529](https://github.com/RandyR99/chessengine/commit/558e529) 2026-10-31 chessengine: show_info: polgar (milano, academy) and y532xl read the search information from RAM, without key presses. polgar keeps the same main line list as mega4 at 0x…
 - [42ec85f](https://github.com/RandyR99/chessengine/commit/42ec85f) 2026-10-31 chessengine: show_info: rebel5 (rebel5a, rebel5b) reads the evaluation and the first move of the main line from RAM like mm4. The Rebell 5.0 program keeps them in the sam…
 - [617edcb](https://github.com/RandyR99/chessengine/commit/617edcb) 2026-10-31 chessengine: show_info: mm4 (mm4a, mm4b, mm4tk, mm4rebel, mm5, mm5a) reads the evaluation and the first move of the main line from RAM, without key presses (the old INFO…
@@ -1743,6 +1763,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [558e529](https://github.com/RandyR99/chessengine/commit/558e529) 2026-10-31 chessengine: show_info: polgar (milano, academy) and y532xl read the search information from RAM, without key presses. polgar keeps the same main line list as mega4 at 0x…
 - [42ec85f](https://github.com/RandyR99/chessengine/commit/42ec85f) 2026-10-31 chessengine: show_info: rebel5 (rebel5a, rebel5b) reads the evaluation and the first move of the main line from RAM like mm4. The Rebell 5.0 program keeps them in the sam…
 - [617edcb](https://github.com/RandyR99/chessengine/commit/617edcb) 2026-10-31 chessengine: show_info: mm4 (mm4a, mm4b, mm4tk, mm4rebel, mm5, mm5a) reads the evaluation and the first move of the main line from RAM, without key presses (the old INFO…
@@ -1875,6 +1896,8 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [347d37b](https://github.com/RandyR99/chessengine/commit/347d37b) 2026-12-28 chessengine: mmirage: keep the board right after captures
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
 - [0a0e2fc](https://github.com/RandyR99/chessengine/commit/0a0e2fc) 2026-10-24 chessengine: mm1, mmirage: rebuilt from the PicoChessv4 originals with output_value (Gemini's mm1 pressed the nonexistent :KEY.0 and lost digit 4); mm1 promote() waits fo…

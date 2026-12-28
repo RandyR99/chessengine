@@ -71,6 +71,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [8081725](https://github.com/RandyR99/chessengine/commit/8081725) 2026-12-28 chessengine: ccmk6: show the moves on the board
 - [e2aa330](https://github.com/RandyR99/mame_for_picochess/commit/e2aa330) 2026-10-20 mame_for_picochess: uci: tournament headings as '40 moves/2h' instead of '40 moves in 2h'
 - [0179a1e](https://github.com/RandyR99/chessengine/commit/0179a1e) 2026-10-17 chessengine: ccmk5: port to MAME 0.289 (output proxies, program-space RAM); fix levels never applied after setup and digits 6-9 crash
 - [f170747](https://github.com/RandyR99/mame_for_picochess/commit/f170747) 2026-10-16 mame_for_picochess: intchess 9 levels; leonardo family 10 levels, leonardoa/b in retro.ini; ccmk5/ccmk6 8 levels (seconds per move, TOURN 40/90)
@@ -186,6 +187,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [e98fc39](https://github.com/RandyR99/mame_for_picochess/commit/e98fc39) 2026-10-29 mame_for_picochess: retro.ini: ponder/brain = y for 32 sets measured to think on the player's time (Phase 3 ponder check, RAM activity during the player's turn from a non-book p…
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
@@ -263,6 +265,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [26c26de](https://github.com/RandyR99/chessengine/commit/26c26de) 2026-11-04 chessengine: interfaces: player's underpromotion through the position setup on 45 more machines
 - [e98fc39](https://github.com/RandyR99/mame_for_picochess/commit/e98fc39) 2026-10-29 mame_for_picochess: retro.ini: ponder/brain = y for 32 sets measured to think on the player's time (Phase 3 ponder check, RAM activity during the player's turn from a non-book p…
 - [af6cb5a](https://github.com/RandyR99/chessengine/commit/af6cb5a) 2026-10-28 chessengine: ignore_late_go for 100 interfaces (Phase 3 late-go check): these machines answer the player's move on their own, so a 'go' that arrives after the reply must…
@@ -394,6 +397,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [0d282c1](https://github.com/RandyR99/chessengine/commit/0d282c1) 2026-11-27 chessengine: init: enter the player's move at real time with artwork and sound (Dirk)
 - [46765bb](https://github.com/RandyR99/chessengine/commit/46765bb) 2026-10-18 chessengine: ssystem3, ssystem4: port to MAME 0.289 (output proxies); fix promotions in game edit
 - [2281abb](https://github.com/RandyR99/mame_for_picochess/commit/2281abb) 2026-10-17 mame_for_picochess: levels: 5 s minimum per move in all non-Fidelity/H+G .uci files; risc2500 family
 
