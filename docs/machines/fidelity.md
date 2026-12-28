@@ -1257,6 +1257,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1299,6 +1300,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1379,6 +1381,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1402,6 +1405,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1444,6 +1448,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1467,6 +1472,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1490,6 +1496,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [d24b7b9](https://github.com/RandyR99/chessengine/commit/d24b7b9) 2026-11-07 chessengine: show_info from the rotating search displays (Novag, Saitek, feagv)
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
@@ -1559,6 +1566,7 @@ MAME chess machines in picochess, part of the [machine overview](../MACHINES.md)
 
 **Commits**
 
+- [7d7cd57](https://github.com/RandyR99/chessengine/commit/7d7cd57) 2026-12-28 chessengine: feagv4 family: faster setup that checks each option
 - [281b4ad](https://github.com/RandyR99/chessengine/commit/281b4ad) 2026-11-07 chessengine: docs: rebuild for the premiere Vancouver info
 - [a853c2a](https://github.com/RandyR99/chessengine/commit/a853c2a) 2026-11-07 chessengine: premiere: show_info from the Vancouver rotating display
 - [b704aee](https://github.com/RandyR99/chessengine/commit/b704aee) 2026-10-29 chessengine: ignore_late_go for the Fidelity and H&amp;G interfaces (Phase 3 late-go check): 43 base interfaces (all 78 Fid/H&amp;G sets) plus premiere (own Vancouver interface).…
